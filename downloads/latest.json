@@ -1,11 +1,11 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "apkUrl": "https://gidhizaa-collab.github.io/downloads/AutomationXAA-latest.apk",
-  "apkUrlVersioned": "https://gidhizaa-collab.github.io/downloads/AutomationXAA-1.0.4.apk",
-  "apk": "AutomationXAA-1.0.4.apk",
-  "size": 23723169,
-  "sha256": "e8d44f56bfeffd9be8144a05f455f78814be87643ebdb779c2c485ad924e0862",
-  "changelog": "- Send Message: send a photo, text and up to 3 link buttons to many groups, with variables ({group_name}, {member_count}, {group_link}, {date} and more), spin text and saved templates\n- Speed modes: Safe, Normal, Fast and Turbo in one tap\n- Rate limits handled automatically: the job waits and continues by itself, nothing is skipped\n- Auto-resume: unfinished jobs continue after the app is closed or the phone restarts\n- Disconnect alert with one-tap Reconnect\n- Home-screen widget with live status and progress\n- Load .txt files into any list (links, numbers, group names)\n- Create groups from a list of names\n- Live progress (done, left, success, failed, speed) and a Statistics page",
+  "apkUrlVersioned": "https://gidhizaa-collab.github.io/downloads/AutomationXAA-latest.apk",
+  "apk": "AutomationXAA-latest.apk",
+  "size": 23726449,
+  "sha256": "aabb2c837c00b8fd6a5ccef1beef58a3ada1718a8559e706e760dd62a5b80c66",
+  "changelog": "- Send Message now has two modes: To groups and To numbers\n- To numbers: send a photo, text and link buttons to your customers' numbers, one by one\n- Load numbers from a .txt file (one per line: number, or name and number) and use {name} and {number} in the message\n- Numbers not on WhatsApp are skipped automatically\n- Do-not-message list: people who reply STOP are never messaged again\n- Safe pacing for numbers: 4-10 s gap and a daily limit in every speed mode",
   "date": "2026-12-02"
 }
