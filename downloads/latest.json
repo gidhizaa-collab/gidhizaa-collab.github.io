@@ -1,11 +1,11 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.0.6",
   "apkUrl": "https://gidhizaa-collab.github.io/downloads/AutomationXAA-latest.apk",
   "apkUrlVersioned": "https://gidhizaa-collab.github.io/downloads/AutomationXAA-latest.apk",
   "apk": "AutomationXAA-latest.apk",
-  "size": 23726449,
-  "sha256": "aabb2c837c00b8fd6a5ccef1beef58a3ada1718a8559e706e760dd62a5b80c66",
-  "changelog": "- Send Message now has two modes: To groups and To numbers\n- To numbers: send a photo, text and link buttons to your customers' numbers, one by one\n- Load numbers from a .txt file (one per line: number, or name and number) and use {name} and {number} in the message\n- Numbers not on WhatsApp are skipped automatically\n- Do-not-message list: people who reply STOP are never messaged again\n- Safe pacing for numbers: 4-10 s gap and a daily limit in every speed mode",
+  "size": 23726805,
+  "sha256": "844a04250f3e07e45668bf22136691e1919a2cf37dd2fb60932f9d8fe7e17a25",
+  "changelog": "- Send to numbers: set your own gap between messages (Min and Max seconds, from 2 s)\n- Send Message now has two modes: To groups and To numbers\n- To numbers: send a photo, text and link buttons to your customers' numbers, one by one\n- Load numbers from a .txt file (one per line: number, or name and number) and use {name} and {number} in the message\n- Numbers not on WhatsApp are skipped automatically\n- Do-not-message list: people who reply STOP are never messaged again\n- Safe pacing for numbers: 4-10 s gap and a daily limit in every speed mode",
   "date": "2026-12-02"
 }
