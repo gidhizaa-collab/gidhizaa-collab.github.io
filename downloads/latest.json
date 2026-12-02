@@ -1,11 +1,11 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "1.0.4",
   "apkUrl": "https://gidhizaa-collab.github.io/downloads/AutomationXAA-latest.apk",
-  "apkUrlVersioned": "https://gidhizaa-collab.github.io/downloads/AutomationXAA-1.0.3.apk",
-  "apk": "AutomationXAA-1.0.3.apk",
-  "size": 23701476,
-  "sha256": "636e444af3993eb9ca511b65566914ccf130b51545c99208f656e1f09dd926bf",
-  "changelog": "- VCF Maker: import contacts from any file (TXT, CSV, TSV, Excel XLSX/XLS, ODS, JSON, VCF, Word DOCX, PDF) with automatic number/name columns, preview, country code, duplicate and invalid number cleanup, and split into several VCF files\n- Invite links: share your referral link, friends get the code filled in automatically\n- Open invite links directly in the app\n- Small fixes and improvements",
-  "date": "2026-11-08"
+  "apkUrlVersioned": "https://gidhizaa-collab.github.io/downloads/AutomationXAA-1.0.4.apk",
+  "apk": "AutomationXAA-1.0.4.apk",
+  "size": 23723169,
+  "sha256": "e8d44f56bfeffd9be8144a05f455f78814be87643ebdb779c2c485ad924e0862",
+  "changelog": "- Send Message: send a photo, text and up to 3 link buttons to many groups, with variables ({group_name}, {member_count}, {group_link}, {date} and more), spin text and saved templates\n- Speed modes: Safe, Normal, Fast and Turbo in one tap\n- Rate limits handled automatically: the job waits and continues by itself, nothing is skipped\n- Auto-resume: unfinished jobs continue after the app is closed or the phone restarts\n- Disconnect alert with one-tap Reconnect\n- Home-screen widget with live status and progress\n- Load .txt files into any list (links, numbers, group names)\n- Create groups from a list of names\n- Live progress (done, left, success, failed, speed) and a Statistics page",
+  "date": "2026-12-02"
 }
