@@ -1,11 +1,11 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
+  "versionCode": 11,
+  "versionName": "1.1.0",
   "apkUrl": "https://gidhizaa-collab.github.io/downloads/AutomationXAA-latest.apk",
   "apkUrlVersioned": "https://gidhizaa-collab.github.io/downloads/AutomationXAA-latest.apk",
   "apk": "AutomationXAA-latest.apk",
-  "size": 23727421,
-  "sha256": "a8dcf5e4dc43bb2f04e4b8c0aa50c1d4be06fea7dd7f81912a33417aaba40986",
-  "changelog": "- Fix: photo messages failed with 'no such file /tmp/...'. Photos now use the app's own temp folder\n- Fix: photo upload failed ('Media upload failed on all hosts')\n- Fix: 'Cannot access pick' error when adding a photo in To numbers\n- Fix: WhatsApp connect stuck on 'Reconnecting (code 405)'. The app now uses the latest WhatsApp Web version\n- Send to numbers: set your own gap between messages (Min and Max seconds, from 2 s)\n- Send Message now has two modes: To groups and To numbers\n- To numbers: send a photo, text and link buttons to your customers' numbers, one by one\n- Load numbers from a .txt file (one per line: number, or name and number) and use {name} and {number} in the message\n- Numbers not on WhatsApp are skipped automatically\n- Do-not-message list: people who reply STOP are never messaged again\n- Safe pacing for numbers: 4-10 s gap and a daily limit in every speed mode",
-  "date": "2026-12-06"
+  "size": 23728317,
+  "sha256": "a401c2379eefe6a759425ba7294afbdd289c24b3900d298f7a6aa4357fde49cc",
+  "changelog": "- Fix: link-button messages failed with 'bad request'. The app now tries other button formats and, if WhatsApp still refuses, sends the links in the message text\n- Fix: photo messages failed with 'no such file /tmp/...'. Photos now use the app's own temp folder\n- Fix: photo upload failed ('Media upload failed on all hosts')\n- Fix: 'Cannot access pick' error when adding a photo in To numbers\n- Fix: WhatsApp connect stuck on 'Reconnecting (code 405)'. The app now uses the latest WhatsApp Web version\n- Send to numbers: set your own gap between messages (Min and Max seconds, from 2 s)\n- Send Message now has two modes: To groups and To numbers\n- To numbers: send a photo, text and link buttons to your customers' numbers, one by one\n- Load numbers from a .txt file (one per line: number, or name and number) and use {name} and {number} in the message\n- Numbers not on WhatsApp are skipped automatically\n- Do-not-message list: people who reply STOP are never messaged again\n- Safe pacing for numbers: 4-10 s gap and a daily limit in every speed mode",
+  "date": "2026-12-27"
 }
